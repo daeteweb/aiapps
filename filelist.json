@@ -80,6 +80,11 @@
     "description": "可測試反應力，看10秒內能按對幾次，按錯會扣時間"
   },
   {
+    "path": "apps/rockpaperscissor.html",
+    "title": "ZERO // 零勝率猜拳",
+    "description": ""
+  },
+  {
     "path": "apps/scorekeeper.html",
     "title": "計分板",
     "description": "玩大老二或是之類牌局的計分，可以設定玩家名稱，每一局只有一個贏家，剩下的都是輸家，會自動加總，可以針對每一局作刪除的動作"
