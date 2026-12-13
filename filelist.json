@@ -45,6 +45,11 @@
     "description": "五十音練習"
   },
   {
+    "path": "apps/marble-wallpaper.html",
+    "title": "有機大理石噪點桌布生成器",
+    "description": ""
+  },
+  {
     "path": "apps/maze.claude.html",
     "title": "迷宮挑戰",
     "description": "滑動控制，目標是滑動左上方塊到右下"
